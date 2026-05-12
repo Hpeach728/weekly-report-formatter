@@ -1,0 +1,44 @@
+{
+  "user_info": {
+    "name": "Your Name",
+    "email": "sender@example.com",
+    "personal_email": "review@example.com",
+    "formal_recipients": [
+      "leader@example.com"
+    ],
+    "cc_emails": []
+  },
+  "paths": {
+    "weekly_reports_dir": "./weekly_reports",
+    "submitted_dir": "./weekly_reports/submitted",
+    "templates_dir": "./templates"
+  },
+  "preferences": {
+    "format_preset": "official-gov",
+    "auto_add_signature": true
+  },
+  "email": {
+    "enabled": false,
+    "sample_review_enabled": false,
+    "formal_send_enabled": false,
+    "subject_template": "{author}周报-{date}",
+    "body": "您好：\n\n附件为本周工作周报，请查阅。",
+    "smtp": {
+      "name": "Your Name",
+      "email": "sender@example.com",
+      "smtp_server": "smtp.example.com",
+      "smtp_port": 465,
+      "smtp_ssl": true,
+      "auth_code_env": "WEEKLY_REPORT_SMTP_AUTH_CODE"
+    },
+    "imap": {
+      "enabled": false,
+      "imap_server": "imap.example.com",
+      "imap_port": 993,
+      "imap_ssl": true,
+      "username": "review@example.com",
+      "password_env": "WEEKLY_REPORT_IMAP_PASSWORD",
+      "mailbox": "INBOX"
+    }
+  }
+}

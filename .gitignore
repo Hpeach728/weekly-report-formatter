@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+weekly-report-config.json
+weekly_reports/
+*.log
+email-manifest.json
+weekly-report-control.md
